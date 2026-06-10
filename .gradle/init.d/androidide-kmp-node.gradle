@@ -1,0 +1,43 @@
+allprojects { project ->
+    def configureAndroidIdeKmpNode = { ClassLoader loader ->
+        [
+            'org.jetbrains.kotlin.gradle.targets.js.nodejs.NodeJsEnvSpec',
+            'org.jetbrains.kotlin.gradle.targets.wasm.nodejs.WasmNodeJsEnvSpec'
+        ].each { specClassName ->
+            try {
+                def specClass = loader.loadClass(specClassName)
+                [project.rootProject, project].unique().each { targetProject ->
+                    def spec = targetProject.extensions.findByType(specClass)
+                    if (spec != null) {
+                        spec.download = false
+                        if (!project.gradle.ext.has('androidideKmpNodeConfiguredSpecs')) {
+                            project.gradle.ext.androidideKmpNodeConfiguredSpecs = [] as Set
+                        }
+                        def logKey = "${targetProject.path}:${specClass.name}"
+                        if (project.gradle.ext.androidideKmpNodeConfiguredSpecs.add(logKey)) {
+                            println "[AndroidIDE] Kotlin ${specClass.simpleName} download disabled for ${targetProject.path}; using PATH node."
+                        }
+                    }
+                }
+            } catch (Throwable ignored) {
+            }
+        }
+    }
+
+    project.plugins.whenPluginAdded { plugin ->
+        if ([
+            'org.jetbrains.kotlin.gradle.targets.js.nodejs.NodeJsPlugin',
+            'org.jetbrains.kotlin.gradle.targets.js.nodejs.NodeJsRootPlugin',
+            'org.jetbrains.kotlin.gradle.targets.wasm.nodejs.WasmNodeJsPlugin',
+            'org.jetbrains.kotlin.gradle.targets.wasm.nodejs.WasmNodeJsRootPlugin'
+        ].contains(plugin.class.name)) {
+            configureAndroidIdeKmpNode(plugin.class.classLoader)
+        }
+    }
+    project.afterEvaluate {
+        configureAndroidIdeKmpNode(project.buildscript.classLoader)
+        project.plugins.each { plugin ->
+            configureAndroidIdeKmpNode(plugin.class.classLoader)
+        }
+    }
+}

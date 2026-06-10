@@ -1,0 +1,590 @@
+2026-06-10T13:04:24.001+0000 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonMain] Assuming the daemon was started with following jvm opts: [-XX:MaxMetaspaceSize=256m, -XX:+HeapDumpOnOutOfMemoryError, -Xms256m, -Xmx512m, -Dfile.encoding=US-ASCII, -Duser.country=US, -Duser.language=en, -Duser.variant]
+2026-06-10T13:04:24.694+0000 [INFO] [org.gradle.launcher.daemon.server.Daemon] start() called on daemon - DefaultDaemonContext[uid=94306241-bb43-442b-816e-32ed566c3d57,javaHome=/opt/java/jdk1.8.0_212,daemonRegistryDir=/home/test/.gradle/daemon,pid=10280,idleTimeout=10800000,priority=NORMAL,daemonOpts=-XX:MaxMetaspaceSize=256m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=US-ASCII,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2026-06-10T13:04:24.798+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface wlan0
+2026-06-10T13:04:24.800+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-06-10T13:04:24.802+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.220.87
+2026-06-10T13:04:24.804+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface rmnet1
+2026-06-10T13:04:24.808+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-06-10T13:04:24.821+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /10.172.9.105
+2026-06-10T13:04:24.823+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface lo
+2026-06-10T13:04:24.825+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? true
+2026-06-10T13:04:24.826+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /127.0.0.1
+2026-06-10T13:04:24.835+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Listening on [fb785ba4-632c-4050-893d-c92792bf5974 port:39215, addresses:[localhost/127.0.0.1]].
+2026-06-10T13:04:24.853+0000 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] Daemon starting at: Wed Jun 10 13:04:24 UTC 2026, with address: [fb785ba4-632c-4050-893d-c92792bf5974 port:39215, addresses:[localhost/127.0.0.1]]
+2026-06-10T13:04:24.854+0000 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertising the daemon address to the clients: [fb785ba4-632c-4050-893d-c92792bf5974 port:39215, addresses:[localhost/127.0.0.1]]
+2026-06-10T13:04:24.856+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertised daemon context: DefaultDaemonContext[uid=94306241-bb43-442b-816e-32ed566c3d57,javaHome=/opt/java/jdk1.8.0_212,daemonRegistryDir=/home/test/.gradle/daemon,pid=10280,idleTimeout=10800000,priority=NORMAL,daemonOpts=-XX:MaxMetaspaceSize=256m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=US-ASCII,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2026-06-10T13:04:24.863+0000 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Storing daemon address: [fb785ba4-632c-4050-893d-c92792bf5974 port:39215, addresses:[localhost/127.0.0.1]], context: DefaultDaemonContext[uid=94306241-bb43-442b-816e-32ed566c3d57,javaHome=/opt/java/jdk1.8.0_212,daemonRegistryDir=/home/test/.gradle/daemon,pid=10280,idleTimeout=10800000,priority=NORMAL,daemonOpts=-XX:MaxMetaspaceSize=256m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=US-ASCII,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2026-06-10T13:04:24.917+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-06-10T13:04:24.935+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-06-10T13:04:24.962+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-06-10T13:04:24.964+0000 [LIFECYCLE] [org.gradle.launcher.daemon.server.Daemon] Daemon server started.
+2026-06-10T13:04:24.972+0000 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonStartupCommunication] Completed writing the daemon greeting. Closing streams...
+2026-06-10T13:04:25.006+0000 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stopOnExpiration() called on daemon
+2026-06-10T13:04:25.013+0000 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] awaitExpiration() called on daemon
+2026-06-10T13:04:25.016+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2026-06-10T13:04:25.047+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:42052 to /127.0.0.1:39215.
+2026-06-10T13:04:25.192+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 15: received class org.gradle.launcher.daemon.protocol.Build
+2026-06-10T13:04:25.194+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 15: Received non-IO message from client: Build{id=5d57f391-eb82-4885-a048-e4ece04808b8, currentDir=/storage/internal_new/project/SmartSwap}
+2026-06-10T13:04:25.196+0000 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=5d57f391-eb82-4885-a048-e4ece04808b8, currentDir=/storage/internal_new/project/SmartSwap}.
+2026-06-10T13:04:25.198+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=5d57f391-eb82-4885-a048-e4ece04808b8, currentDir=/storage/internal_new/project/SmartSwap} with connection: socket connection from /127.0.0.1:39215 to /127.0.0.1:42052.
+2026-06-10T13:04:25.215+0000 [ERROR] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=5d57f391-eb82-4885-a048-e4ece04808b8, currentDir=/storage/internal_new/project/SmartSwap}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:39215 to /127.0.0.1:42052] after 0.0 minutes of idle
+2026-06-10T13:04:25.217+0000 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [fb785ba4-632c-4050-893d-c92792bf5974 port:39215, addresses:[localhost/127.0.0.1]]
+2026-06-10T13:04:25.219+0000 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [fb785ba4-632c-4050-893d-c92792bf5974 port:39215, addresses:[localhost/127.0.0.1]]
+2026-06-10T13:04:25.224+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-06-10T13:04:25.227+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-06-10T13:04:25.235+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-06-10T13:04:25.237+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2026-06-10T13:04:25.238+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2026-06-10T13:04:25.241+0000 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=5d57f391-eb82-4885-a048-e4ece04808b8, currentDir=/storage/internal_new/project/SmartSwap}. Dispatching build started information...
+2026-06-10T13:04:25.244+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 17: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@25b54463
+2026-06-10T13:04:25.255+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: {PATH=/opt/java/jdk1.8.0_212/bin:/opt/android_sdk/platform-tools:/opt/android_sdk/tools/bin:/opt/android_sdk/tools:/opt/java/jdk1.8.0_212/bin:/opt/gradle/gradle-6.1.1/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games, SHELL=/bin/bash, JAVA_HOME=/opt/java/jdk1.8.0_212, SSH_CLIENT=127.0.0.1 52202 3088, OLDPWD=/storage/internal_new/project/SmartSwap, USER=test, ANDROID_HOME=/opt/android_sdk, SSH_CONNECTION=127.0.0.1 52202 127.0.0.1 3088, LOGNAME=test, PWD=/storage/internal_new/project/SmartSwap, HOME=/home/test, SHLVL=1, _=./gradlew}
+2026-06-10T13:04:25.280+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2026-06-10T13:04:25.282+0000 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 10280). The daemon log file: /home/test/.gradle/daemon/6.1.1/daemon-10280.out.log
+2026-06-10T13:04:25.291+0000 [INFO] [org.gradle.launcher.daemon.server.exec.LogAndCheckHealth] Starting build in new daemon [memory: 477.6 MB]
+2026-06-10T13:04:25.324+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2026-06-10T13:04:25.326+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=94306241-bb43-442b-816e-32ed566c3d57,javaHome=/opt/java/jdk1.8.0_212,daemonRegistryDir=/home/test/.gradle/daemon,pid=10280,idleTimeout=10800000,priority=NORMAL,daemonOpts=-XX:MaxMetaspaceSize=256m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=US-ASCII,-Duser.country=US,-Duser.language=en,-Duser.variant]
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+A problem occurred configuring root project 'SmartSwap'.
+> Could not resolve all artifacts for configuration ':classpath'.
+   > Could not download gradle-4.0.0.jar (com.android.tools.build:gradle:4.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/4.0.0/gradle-4.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/4.0.0/gradle-4.0.0.jar'.
+            > dl.google.com
+   > Could not download kotlin-gradle-plugin-1.5.0.jar (org.jetbrains.kotlin:kotlin-gradle-plugin:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin/1.5.0/kotlin-gradle-plugin-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin/1.5.0/kotlin-gradle-plugin-1.5.0.jar'.
+            > Function not implemented (Write failed)
+   > Could not download builder-4.0.0.jar (com.android.tools.build:builder:4.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/build/builder/4.0.0/builder-4.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/build/builder/4.0.0/builder-4.0.0.jar'.
+            > dl.google.com
+   > Could not download aaptcompiler-4.0.0.jar (com.android.tools.build:aaptcompiler:4.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/build/aaptcompiler/4.0.0/aaptcompiler-4.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/build/aaptcompiler/4.0.0/aaptcompiler-4.0.0.jar'.
+            > dl.google.com
+   > Could not download crash-27.0.0.jar (com.android.tools.analytics-library:crash:27.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/analytics-library/crash/27.0.0/crash-27.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/analytics-library/crash/27.0.0/crash-27.0.0.jar'.
+            > dl.google.com
+   > Could not download lint-gradle-api-27.0.0.jar (com.android.tools.lint:lint-gradle-api:27.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/lint/lint-gradle-api/27.0.0/lint-gradle-api-27.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/lint/lint-gradle-api/27.0.0/lint-gradle-api-27.0.0.jar'.
+            > dl.google.com: Name or service not known
+   > Could not download gradle-api-4.0.0.jar (com.android.tools.build:gradle-api:4.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle-api/4.0.0/gradle-api-4.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle-api/4.0.0/gradle-api-4.0.0.jar'.
+            > dl.google.com
+   > Could not download databinding-compiler-common-4.0.0.jar (androidx.databinding:databinding-compiler-common:4.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/androidx/databinding/databinding-compiler-common/4.0.0/databinding-compiler-common-4.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/androidx/databinding/databinding-compiler-common/4.0.0/databinding-compiler-common-4.0.0.jar'.
+            > dl.google.com
+   > Could not download manifest-merger-27.0.0.jar (com.android.tools.build:manifest-merger:27.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/build/manifest-merger/27.0.0/manifest-merger-27.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/build/manifest-merger/27.0.0/manifest-merger-27.0.0.jar'.
+            > dl.google.com
+   > Could not download sdk-common-27.0.0.jar (com.android.tools:sdk-common:27.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/sdk-common/27.0.0/sdk-common-27.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/sdk-common/27.0.0/sdk-common-27.0.0.jar'.
+            > dl.google.com
+   > Could not download builder-test-api-4.0.0.jar (com.android.tools.build:builder-test-api:4.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/build/builder-test-api/4.0.0/builder-test-api-4.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/build/builder-test-api/4.0.0/builder-test-api-4.0.0.jar'.
+            > dl.google.com
+   > Could not download ddmlib-27.0.0.jar (com.android.tools.ddms:ddmlib:27.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/ddms/ddmlib/27.0.0/ddmlib-27.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/ddms/ddmlib/27.0.0/ddmlib-27.0.0.jar'.
+            > dl.google.com
+   > Could not download signflinger-4.0.0.jar (com.android:signflinger:4.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/signflinger/4.0.0/signflinger-4.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/signflinger/4.0.0/signflinger-4.0.0.jar'.
+            > dl.google.com
+   > Could not download zipflinger-4.0.0.jar (com.android:zipflinger:4.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/zipflinger/4.0.0/zipflinger-4.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/zipflinger/4.0.0/zipflinger-4.0.0.jar'.
+            > dl.google.com
+   > Could not download tracker-27.0.0.jar (com.android.tools.analytics-library:tracker:27.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/analytics-library/tracker/27.0.0/tracker-27.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/analytics-library/tracker/27.0.0/tracker-27.0.0.jar'.
+            > dl.google.com
+   > Could not download sdklib-27.0.0.jar (com.android.tools:sdklib:27.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/sdklib/27.0.0/sdklib-27.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/sdklib/27.0.0/sdklib-27.0.0.jar'.
+            > dl.google.com
+   > Could not download layoutlib-api-27.0.0.jar (com.android.tools.layoutlib:layoutlib-api:27.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/layoutlib/layoutlib-api/27.0.0/layoutlib-api-27.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/layoutlib/layoutlib-api/27.0.0/layoutlib-api-27.0.0.jar'.
+            > dl.google.com
+   > Could not download dvlib-27.0.0.jar (com.android.tools:dvlib:27.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/dvlib/27.0.0/dvlib-27.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/dvlib/27.0.0/dvlib-27.0.0.jar'.
+            > dl.google.com
+   > Could not download repository-27.0.0.jar (com.android.tools:repository:27.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/repository/27.0.0/repository-27.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/repository/27.0.0/repository-27.0.0.jar'.
+            > dl.google.com
+   > Could not download shared-27.0.0.jar (com.android.tools.analytics-library:shared:27.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/analytics-library/shared/27.0.0/shared-27.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/analytics-library/shared/27.0.0/shared-27.0.0.jar'.
+            > dl.google.com
+   > Could not download common-27.0.0.jar (com.android.tools:common:27.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/common/27.0.0/common-27.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/common/27.0.0/common-27.0.0.jar'.
+            > dl.google.com
+   > Could not download kotlin-stdlib-jdk8-1.3.72.jar (org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.3.72)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.3.72/kotlin-stdlib-jdk8-1.3.72.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.3.72/kotlin-stdlib-jdk8-1.3.72.jar'.
+            > repo.maven.apache.org
+   > Could not download transform-api-2.0.0-deprecated-use-gradle-api.jar (com.android.tools.build:transform-api:2.0.0-deprecated-use-gradle-api)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/build/transform-api/2.0.0-deprecated-use-gradle-api/transform-api-2.0.0-deprecated-use-gradle-api.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/build/transform-api/2.0.0-deprecated-use-gradle-api/transform-api-2.0.0-deprecated-use-gradle-api.jar'.
+            > dl.google.com
+   > Could not download jetifier-processor-1.0.0-beta09.jar (com.android.tools.build.jetifier:jetifier-processor:1.0.0-beta09)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/build/jetifier/jetifier-processor/1.0.0-beta09/jetifier-processor-1.0.0-beta09.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/build/jetifier/jetifier-processor/1.0.0-beta09/jetifier-processor-1.0.0-beta09.jar'.
+            > dl.google.com
+   > Could not download asm-commons-7.0.jar (org.ow2.asm:asm-commons:7.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/7.0/asm-commons-7.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/7.0/asm-commons-7.0.jar'.
+            > repo.maven.apache.org
+   > Could not download asm-util-7.0.jar (org.ow2.asm:asm-util:7.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/7.0/asm-util-7.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/7.0/asm-util-7.0.jar'.
+            > repo.maven.apache.org
+   > Could not download asm-analysis-7.0.jar (org.ow2.asm:asm-analysis:7.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/7.0/asm-analysis-7.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/7.0/asm-analysis-7.0.jar'.
+            > repo.maven.apache.org: Name or service not known
+   > Could not download asm-tree-7.0.jar (org.ow2.asm:asm-tree:7.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/7.0/asm-tree-7.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/7.0/asm-tree-7.0.jar'.
+            > repo.maven.apache.org
+   > Could not download asm-7.0.jar (org.ow2.asm:asm:7.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm/7.0/asm-7.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm/7.0/asm-7.0.jar'.
+            > repo.maven.apache.org
+   > Could not download jopt-simple-4.9.jar (net.sf.jopt-simple:jopt-simple:4.9)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/net/sf/jopt-simple/jopt-simple/4.9/jopt-simple-4.9.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/net/sf/jopt-simple/jopt-simple/4.9/jopt-simple-4.9.jar'.
+            > repo.maven.apache.org
+   > Could not download proguard-gradle-6.0.3.jar (net.sf.proguard:proguard-gradle:6.0.3)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/net/sf/proguard/proguard-gradle/6.0.3/proguard-gradle-6.0.3.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/net/sf/proguard/proguard-gradle/6.0.3/proguard-gradle-6.0.3.jar'.
+            > repo.maven.apache.org
+   > Could not download bundletool-0.13.2.jar (com.android.tools.build:bundletool:0.13.2)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/build/bundletool/0.13.2/bundletool-0.13.2.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/build/bundletool/0.13.2/bundletool-0.13.2.jar'.
+            > dl.google.com
+   > Could not download jetifier-core-1.0.0-beta09.jar (com.android.tools.build.jetifier:jetifier-core:1.0.0-beta09)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/build/jetifier/jetifier-core/1.0.0-beta09/jetifier-core-1.0.0-beta09.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/build/jetifier/jetifier-core/1.0.0-beta09/jetifier-core-1.0.0-beta09.jar'.
+            > dl.google.com
+   > Could not download protobuf-java-util-3.10.0.jar (com.google.protobuf:protobuf-java-util:3.10.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/protobuf/protobuf-java-util/3.10.0/protobuf-java-util-3.10.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/google/protobuf/protobuf-java-util/3.10.0/protobuf-java-util-3.10.0.jar'.
+            > repo.maven.apache.org
+   > Could not download tink-1.3.0-rc2.jar (com.google.crypto.tink:tink:1.3.0-rc2)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/crypto/tink/tink/1.3.0-rc2/tink-1.3.0-rc2.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/google/crypto/tink/tink/1.3.0-rc2/tink-1.3.0-rc2.jar'.
+            > repo.maven.apache.org
+   > Could not download protos-27.0.0.jar (com.android.tools.analytics-library:protos:27.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/analytics-library/protos/27.0.0/protos-27.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/analytics-library/protos/27.0.0/protos-27.0.0.jar'.
+            > dl.google.com
+   > Could not download aapt2-proto-4.0.0-6051327.jar (com.android.tools.build:aapt2-proto:4.0.0-6051327)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/build/aapt2-proto/4.0.0-6051327/aapt2-proto-4.0.0-6051327.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/build/aapt2-proto/4.0.0-6051327/aapt2-proto-4.0.0-6051327.jar'.
+            > dl.google.com
+   > Could not download protobuf-java-3.10.0.jar (com.google.protobuf:protobuf-java:3.10.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/protobuf/protobuf-java/3.10.0/protobuf-java-3.10.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/google/protobuf/protobuf-java/3.10.0/protobuf-java-3.10.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-gradle-plugin-api-1.5.0.jar (org.jetbrains.kotlin:kotlin-gradle-plugin-api:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/1.5.0/kotlin-gradle-plugin-api-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/1.5.0/kotlin-gradle-plugin-api-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-gradle-plugin-model-1.5.0.jar (org.jetbrains.kotlin:kotlin-gradle-plugin-model:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-model/1.5.0/kotlin-gradle-plugin-model-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-model/1.5.0/kotlin-gradle-plugin-model-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-util-klib-1.5.0.jar (org.jetbrains.kotlin:kotlin-util-klib:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-util-klib/1.5.0/kotlin-util-klib-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-util-klib/1.5.0/kotlin-util-klib-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-annotation-processing-gradle-1.5.0.jar (org.jetbrains.kotlin:kotlin-annotation-processing-gradle:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-annotation-processing-gradle/1.5.0/kotlin-annotation-processing-gradle-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-annotation-processing-gradle/1.5.0/kotlin-annotation-processing-gradle-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-android-extensions-1.5.0.jar (org.jetbrains.kotlin:kotlin-android-extensions:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-android-extensions/1.5.0/kotlin-android-extensions-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-android-extensions/1.5.0/kotlin-android-extensions-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-compiler-runner-1.5.0.jar (org.jetbrains.kotlin:kotlin-compiler-runner:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-runner/1.5.0/kotlin-compiler-runner-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-runner/1.5.0/kotlin-compiler-runner-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-compiler-embeddable-1.5.0.jar (org.jetbrains.kotlin:kotlin-compiler-embeddable:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-embeddable/1.5.0/kotlin-compiler-embeddable-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-embeddable/1.5.0/kotlin-compiler-embeddable-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-scripting-compiler-embeddable-1.5.0.jar (org.jetbrains.kotlin:kotlin-scripting-compiler-embeddable:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/1.5.0/kotlin-scripting-compiler-embeddable-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/1.5.0/kotlin-scripting-compiler-embeddable-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-scripting-compiler-impl-embeddable-1.5.0.jar (org.jetbrains.kotlin:kotlin-scripting-compiler-impl-embeddable:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/1.5.0/kotlin-scripting-compiler-impl-embeddable-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/1.5.0/kotlin-scripting-compiler-impl-embeddable-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-daemon-client-1.5.0.jar (org.jetbrains.kotlin:kotlin-daemon-client:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-daemon-client/1.5.0/kotlin-daemon-client-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-daemon-client/1.5.0/kotlin-daemon-client-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-reflect-1.5.0.jar (org.jetbrains.kotlin:kotlin-reflect:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-reflect/1.5.0/kotlin-reflect-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-reflect/1.5.0/kotlin-reflect-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-stdlib-jdk7-1.3.72.jar (org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.3.72)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.3.72/kotlin-stdlib-jdk7-1.3.72.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.3.72/kotlin-stdlib-jdk7-1.3.72.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-util-io-1.5.0.jar (org.jetbrains.kotlin:kotlin-util-io:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-util-io/1.5.0/kotlin-util-io-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-util-io/1.5.0/kotlin-util-io-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-scripting-jvm-1.5.0.jar (org.jetbrains.kotlin:kotlin-scripting-jvm:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-jvm/1.5.0/kotlin-scripting-jvm-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-jvm/1.5.0/kotlin-scripting-jvm-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-scripting-common-1.5.0.jar (org.jetbrains.kotlin:kotlin-scripting-common:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-common/1.5.0/kotlin-scripting-common-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-common/1.5.0/kotlin-scripting-common-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlinx-coroutines-core-1.3.8.jar (org.jetbrains.kotlinx:kotlinx-coroutines-core:1.3.8)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core/1.3.8/kotlinx-coroutines-core-1.3.8.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core/1.3.8/kotlinx-coroutines-core-1.3.8.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-stdlib-1.5.0.jar (org.jetbrains.kotlin:kotlin-stdlib:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.5.0/kotlin-stdlib-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.5.0/kotlin-stdlib-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download gson-2.8.6.jar (com.google.code.gson:gson:2.8.6)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.8.6/gson-2.8.6.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.8.6/gson-2.8.6.jar'.
+            > repo.maven.apache.org
+   > Could not download gradle-download-task-4.1.1.jar (de.undercouch:gradle-download-task:4.1.1)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/de/undercouch/gradle-download-task/4.1.1/gradle-download-task-4.1.1.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/de/undercouch/gradle-download-task/4.1.1/gradle-download-task-4.1.1.jar'.
+            > repo.maven.apache.org
+   > Could not download semver4j-0.16.4-nodeps.jar (com.github.gundy:semver4j:0.16.4)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/github/gundy/semver4j/0.16.4/semver4j-0.16.4-nodeps.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/github/gundy/semver4j/0.16.4/semver4j-0.16.4-nodeps.jar'.
+            > repo.maven.apache.org
+   > Could not download builder-model-4.0.0.jar (com.android.tools.build:builder-model:4.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/build/builder-model/4.0.0/builder-model-4.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/build/builder-model/4.0.0/builder-model-4.0.0.jar'.
+            > dl.google.com
+   > Could not download apkzlib-4.0.0.jar (com.android.tools.build:apkzlib:4.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/build/apkzlib/4.0.0/apkzlib-4.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/build/apkzlib/4.0.0/apkzlib-4.0.0.jar'.
+            > dl.google.com
+   > Could not download apksig-4.0.0.jar (com.android.tools.build:apksig:4.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/build/apksig/4.0.0/apksig-4.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/build/apksig/4.0.0/apksig-4.0.0.jar'.
+            > dl.google.com
+   > Could not download javawriter-2.5.0.jar (com.squareup:javawriter:2.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/squareup/javawriter/2.5.0/javawriter-2.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/squareup/javawriter/2.5.0/javawriter-2.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download bcpkix-jdk15on-1.56.jar (org.bouncycastle:bcpkix-jdk15on:1.56)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/bouncycastle/bcpkix-jdk15on/1.56/bcpkix-jdk15on-1.56.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/bouncycastle/bcpkix-jdk15on/1.56/bcpkix-jdk15on-1.56.jar'.
+            > repo.maven.apache.org
+   > Could not download bcprov-jdk15on-1.56.jar (org.bouncycastle:bcprov-jdk15on:1.56)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk15on/1.56/bcprov-jdk15on-1.56.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk15on/1.56/bcprov-jdk15on-1.56.jar'.
+            > repo.maven.apache.org
+   > Could not download javax.inject-1.jar (javax.inject:javax.inject:1)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.jar'.
+            > repo.maven.apache.org
+   > Could not download fastutil-7.2.0.jar (it.unimi.dsi:fastutil:7.2.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/it/unimi/dsi/fastutil/7.2.0/fastutil-7.2.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/it/unimi/dsi/fastutil/7.2.0/fastutil-7.2.0.jar'.
+            > repo.maven.apache.org
+   > Could not download json-simple-1.1.jar (com.googlecode.json-simple:json-simple:1.1)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/googlecode/json-simple/json-simple/1.1/json-simple-1.1.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/googlecode/json-simple/json-simple/1.1/json-simple-1.1.jar'.
+            > repo.maven.apache.org
+   > Could not download jimfs-1.1.jar (com.google.jimfs:jimfs:1.1)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/jimfs/jimfs/1.1/jimfs-1.1.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/google/jimfs/jimfs/1.1/jimfs-1.1.jar'.
+            > repo.maven.apache.org
+   > Could not download guava-28.1-jre.jar (com.google.guava:guava:28.1-jre)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/guava/guava/28.1-jre/guava-28.1-jre.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/google/guava/guava/28.1-jre/guava-28.1-jre.jar'.
+            > repo.maven.apache.org
+   > Could not download annotations-27.0.0.jar (com.android.tools:annotations:27.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/tools/annotations/27.0.0/annotations-27.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/tools/annotations/27.0.0/annotations-27.0.0.jar'.
+            > dl.google.com
+   > Could not download httpmime-4.5.6.jar (org.apache.httpcomponents:httpmime:4.5.6)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpmime/4.5.6/httpmime-4.5.6.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpmime/4.5.6/httpmime-4.5.6.jar'.
+            > repo.maven.apache.org
+   > Could not download httpclient-4.5.6.jar (org.apache.httpcomponents:httpclient:4.5.6)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.6/httpclient-4.5.6.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.6/httpclient-4.5.6.jar'.
+            > repo.maven.apache.org
+   > Could not download httpcore-4.4.10.jar (org.apache.httpcomponents:httpcore:4.4.10)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.10/httpcore-4.4.10.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.10/httpcore-4.4.10.jar'.
+            > repo.maven.apache.org
+   > Could not download databinding-common-4.0.0.jar (androidx.databinding:databinding-common:4.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/androidx/databinding/databinding-common/4.0.0/databinding-common-4.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/androidx/databinding/databinding-common/4.0.0/databinding-common-4.0.0.jar'.
+            > dl.google.com
+   > Could not download baseLibrary-4.0.0.jar (com.android.databinding:baseLibrary:4.0.0)
+      > Could not get resource 'https://dl.google.com/dl/android/maven2/com/android/databinding/baseLibrary/4.0.0/baseLibrary-4.0.0.jar'.
+         > Could not GET 'https://dl.google.com/dl/android/maven2/com/android/databinding/baseLibrary/4.0.0/baseLibrary-4.0.0.jar'.
+            > dl.google.com
+   > Could not download antlr4-4.5.3.jar (org.antlr:antlr4:4.5.3)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/antlr/antlr4/4.5.3/antlr4-4.5.3.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/antlr/antlr4/4.5.3/antlr4-4.5.3.jar'.
+            > repo.maven.apache.org
+   > Could not download commons-io-2.4.jar (commons-io:commons-io:2.4)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/commons-io/commons-io/2.4/commons-io-2.4.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/commons-io/commons-io/2.4/commons-io-2.4.jar'.
+            > repo.maven.apache.org
+   > Could not download juniversalchardet-1.0.3.jar (com.googlecode.juniversalchardet:juniversalchardet:1.0.3)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/googlecode/juniversalchardet/juniversalchardet/1.0.3/juniversalchardet-1.0.3.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/googlecode/juniversalchardet/juniversalchardet/1.0.3/juniversalchardet-1.0.3.jar'.
+            > repo.maven.apache.org
+   > Could not download javapoet-1.10.0.jar (com.squareup:javapoet:1.10.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/squareup/javapoet/1.10.0/javapoet-1.10.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/squareup/javapoet/1.10.0/javapoet-1.10.0.jar'.
+            > repo.maven.apache.org
+   > Could not download jaxb-runtime-2.3.1.jar (org.glassfish.jaxb:jaxb-runtime:2.3.1)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-runtime/2.3.1/jaxb-runtime-2.3.1.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-runtime/2.3.1/jaxb-runtime-2.3.1.jar'.
+            > repo.maven.apache.org
+   > Could not download proguard-base-6.0.3.jar (net.sf.proguard:proguard-base:6.0.3)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/net/sf/proguard/proguard-base/6.0.3/proguard-base-6.0.3.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/net/sf/proguard/proguard-base/6.0.3/proguard-base-6.0.3.jar'.
+            > repo.maven.apache.org
+   > Could not download auto-value-annotations-1.6.2.jar (com.google.auto.value:auto-value-annotations:1.6.2)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/auto/value/auto-value-annotations/1.6.2/auto-value-annotations-1.6.2.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/google/auto/value/auto-value-annotations/1.6.2/auto-value-annotations-1.6.2.jar'.
+            > repo.maven.apache.org
+   > Could not download error_prone_annotations-2.3.2.jar (com.google.errorprone:error_prone_annotations:2.3.2)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.3.2/error_prone_annotations-2.3.2.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.3.2/error_prone_annotations-2.3.2.jar'.
+            > repo.maven.apache.org
+   > Could not download jdom2-2.0.6.jar (org.jdom:jdom2:2.0.6)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6/jdom2-2.0.6.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6/jdom2-2.0.6.jar'.
+            > repo.maven.apache.org
+   > Could not download json-20180813.jar (org.json:json:20180813)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/json/json/20180813/json-20180813.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/json/json/20180813/json-20180813.jar'.
+            > repo.maven.apache.org
+   > Could not download annotations-13.0.jar (org.jetbrains:annotations:13.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-stdlib-common-1.5.0.jar (org.jetbrains.kotlin:kotlin-stdlib-common:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-common/1.5.0/kotlin-stdlib-common-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-common/1.5.0/kotlin-stdlib-common-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-script-runtime-1.5.0.jar (org.jetbrains.kotlin:kotlin-script-runtime:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-script-runtime/1.5.0/kotlin-script-runtime-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-script-runtime/1.5.0/kotlin-script-runtime-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-daemon-embeddable-1.5.0.jar (org.jetbrains.kotlin:kotlin-daemon-embeddable:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-daemon-embeddable/1.5.0/kotlin-daemon-embeddable-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-daemon-embeddable/1.5.0/kotlin-daemon-embeddable-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download trove4j-1.0.20181211.jar (org.jetbrains.intellij.deps:trove4j:1.0.20181211)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/intellij/deps/trove4j/1.0.20181211/trove4j-1.0.20181211.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/intellij/deps/trove4j/1.0.20181211/trove4j-1.0.20181211.jar'.
+            > repo.maven.apache.org
+   > Could not download kotlin-build-common-1.5.0.jar (org.jetbrains.kotlin:kotlin-build-common:1.5.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-build-common/1.5.0/kotlin-build-common-1.5.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-build-common/1.5.0/kotlin-build-common-1.5.0.jar'.
+            > repo.maven.apache.org
+   > Could not download commons-compress-1.12.jar (org.apache.commons:commons-compress:1.12)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.12/commons-compress-1.12.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.12/commons-compress-1.12.jar'.
+            > repo.maven.apache.org
+   > Could not download trove4j-20160824.jar (org.jetbrains.trove4j:trove4j:20160824)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/trove4j/trove4j/20160824/trove4j-20160824.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/trove4j/trove4j/20160824/trove4j-20160824.jar'.
+            > repo.maven.apache.org
+   > Could not download kxml2-2.3.0.jar (net.sf.kxml:kxml2:2.3.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/net/sf/kxml/kxml2/2.3.0/kxml2-2.3.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/net/sf/kxml/kxml2/2.3.0/kxml2-2.3.0.jar'.
+            > repo.maven.apache.org
+   > Could not download jsr305-3.0.2.jar (com.google.code.findbugs:jsr305:3.0.2)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar'.
+            > repo.maven.apache.org
+   > Could not download failureaccess-1.0.1.jar (com.google.guava:failureaccess:1.0.1)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar'.
+            > repo.maven.apache.org
+   > Could not download listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar (com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar'.
+            > repo.maven.apache.org
+   > Could not download checker-qual-2.8.1.jar (org.checkerframework:checker-qual:2.8.1)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/2.8.1/checker-qual-2.8.1.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/2.8.1/checker-qual-2.8.1.jar'.
+            > repo.maven.apache.org
+   > Could not download j2objc-annotations-1.3.jar (com.google.j2objc:j2objc-annotations:1.3)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar'.
+            > repo.maven.apache.org
+   > Could not download animal-sniffer-annotations-1.18.jar (org.codehaus.mojo:animal-sniffer-annotations:1.18)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/codehaus/mojo/animal-sniffer-annotations/1.18/animal-sniffer-annotations-1.18.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/codehaus/mojo/animal-sniffer-annotations/1.18/animal-sniffer-annotations-1.18.jar'.
+            > repo.maven.apache.org
+   > Could not download commons-logging-1.2.jar (commons-logging:commons-logging:1.2)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.jar'.
+            > repo.maven.apache.org
+   > Could not download commons-codec-1.10.jar (commons-codec:commons-codec:1.10)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.10/commons-codec-1.10.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.10/commons-codec-1.10.jar'.
+            > repo.maven.apache.org
+   > Could not download jaxb-api-2.3.1.jar (javax.xml.bind:jaxb-api:2.3.1)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.jar'.
+            > repo.maven.apache.org
+   > Could not download txw2-2.3.1.jar (org.glassfish.jaxb:txw2:2.3.1)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/glassfish/jaxb/txw2/2.3.1/txw2-2.3.1.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/glassfish/jaxb/txw2/2.3.1/txw2-2.3.1.jar'.
+            > repo.maven.apache.org
+   > Could not download istack-commons-runtime-3.0.7.jar (com.sun.istack:istack-commons-runtime:3.0.7)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/sun/istack/istack-commons-runtime/3.0.7/istack-commons-runtime-3.0.7.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/sun/istack/istack-commons-runtime/3.0.7/istack-commons-runtime-3.0.7.jar'.
+            > repo.maven.apache.org
+   > Could not download stax-ex-1.8.jar (org.jvnet.staxex:stax-ex:1.8)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/jvnet/staxex/stax-ex/1.8/stax-ex-1.8.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/jvnet/staxex/stax-ex/1.8/stax-ex-1.8.jar'.
+            > repo.maven.apache.org
+   > Could not download FastInfoset-1.2.15.jar (com.sun.xml.fastinfoset:FastInfoset:1.2.15)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/sun/xml/fastinfoset/FastInfoset/1.2.15/FastInfoset-1.2.15.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/sun/xml/fastinfoset/FastInfoset/1.2.15/FastInfoset-1.2.15.jar'.
+            > repo.maven.apache.org
+   > Could not download javax.activation-api-1.2.0.jar (javax.activation:javax.activation-api:1.2.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0.jar'.
+            > repo.maven.apache.org
+   > Could not download javax.activation-1.2.0.jar (com.sun.activation:javax.activation:1.2.0)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/com/sun/activation/javax.activation/1.2.0/javax.activation-1.2.0.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/com/sun/activation/javax.activation/1.2.0/javax.activation-1.2.0.jar'.
+            > repo.maven.apache.org
+> Failed to notify project evaluation listener.
+   > androidide_kmp_node_em7qs8rkpy1yk2jkrj3cgig9h$_run_closure1$_closure2$_closure5
+
+* Try:
+Run with --stacktrace option to get the stack trace. Run with --info or --debug option to get more log output. Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+BUILD FAILED in 1m 4s
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Failed to notify root build lifecycle listener.
+> Could not update /home/test/.gradle/caches/6.1.1/file-changes/last-build.bin
+> Could not update /storage/internal_new/project/SmartSwap/.gradle/6.1.1/fileChanges/last-build.bin
+
+* Try:
+Run with --stacktrace option to get the stack trace. Run with --info or --debug option to get more log output. Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+BUILD FAILED in 1m 8s
+2026-06-10T13:05:22.193+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has finished executing the build.
+2026-06-10T13:05:22.207+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2026-06-10T13:05:22.211+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: finished waiting for DaemonCommandExecution[command = Build{id=5d57f391-eb82-4885-a048-e4ece04808b8, currentDir=/storage/internal_new/project/SmartSwap}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:39215 to /127.0.0.1:42052]. Result net.rubygrapefruit.platform.NativeException: Could not set process working directory to '/home/test/.gradle/daemon/6.1.1': could not setcwd() (errno 38: Function not implemented) with state Busy
+2026-06-10T13:05:22.213+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: completed DaemonCommandExecution[command = Build{id=5d57f391-eb82-4885-a048-e4ece04808b8, currentDir=/storage/internal_new/project/SmartSwap}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:39215 to /127.0.0.1:42052]
+2026-06-10T13:05:22.214+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2026-06-10T13:05:22.216+0000 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as idle, address: [fb785ba4-632c-4050-893d-c92792bf5974 port:39215, addresses:[localhost/127.0.0.1]]
+2026-06-10T13:05:22.217+0000 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [fb785ba4-632c-4050-893d-c92792bf5974 port:39215, addresses:[localhost/127.0.0.1]]
+2026-06-10T13:05:22.221+0000 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stop() called on daemon
+2026-06-10T13:05:22.223+0000 [INFO] [org.gradle.launcher.daemon.server.Daemon] Stop requested. Daemon is removing its presence from the registry...
+2026-06-10T13:05:22.223+0000 [WARN] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Unable to execute command Build{id=5d57f391-eb82-4885-a048-e4ece04808b8, currentDir=/storage/internal_new/project/SmartSwap} from socket connection from /127.0.0.1:39215 to /127.0.0.1:42052. Dispatching the failure to the daemon client
+org.gradle.api.UncheckedIOException: java.io.IOException: Function not implemented
+	at org.gradle.internal.FileUtils.canonicalize(FileUtils.java:204)
+	at org.gradle.cache.internal.DefaultFileLockManager.lock(DefaultFileLockManager.java:104)
+	at org.gradle.cache.internal.DefaultFileLockManager.lock(DefaultFileLockManager.java:96)
+	at org.gradle.cache.internal.DefaultFileLockManager.lock(DefaultFileLockManager.java:91)
+	at org.gradle.cache.internal.OnDemandFileAccess.updateFile(OnDemandFileAccess.java:51)
+	at org.gradle.cache.internal.SimpleStateCache.update(SimpleStateCache.java:87)
+	at org.gradle.cache.internal.FileIntegrityViolationSuppressingPersistentStateCacheDecorator$1.create(FileIntegrityViolationSuppressingPersistentStateCacheDecorator.java:50)
+	at org.gradle.cache.internal.FileIntegrityViolationSuppressingPersistentStateCacheDecorator.doUpdate(FileIntegrityViolationSuppressingPersistentStateCacheDecorator.java:67)
+	at org.gradle.cache.internal.FileIntegrityViolationSuppressingPersistentStateCacheDecorator.update(FileIntegrityViolationSuppressingPersistentStateCacheDecorator.java:47)
+	at org.gradle.launcher.daemon.registry.PersistentDaemonRegistry.markState(PersistentDaemonRegistry.java:152)
+	at org.gradle.launcher.daemon.server.DaemonRegistryUpdater.onCompleteActivity(DaemonRegistryUpdater.java:61)
+	at org.gradle.launcher.daemon.server.Daemon$3.run(Daemon.java:144)
+	at org.gradle.launcher.daemon.server.DaemonStateCoordinator.onFinishCommand(DaemonStateCoordinator.java:406)
+	at org.gradle.launcher.daemon.server.DaemonStateCoordinator.runCommand(DaemonStateCoordinator.java:306)
+	at org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy.doBuild(StartBuildOrRespondWithBusy.java:56)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildCommandOnly.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.ReturnResult.execute(ReturnResult.java:36)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.api.HandleReportStatus.execute(HandleReportStatus.java:33)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.HandleCancel.execute(HandleCancel.java:39)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.api.HandleInvalidateVirtualFileSystem.execute(HandleInvalidateVirtualFileSystem.java:46)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.api.HandleStop.execute(HandleStop.java:45)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.DaemonCommandExecuter.executeCommand(DaemonCommandExecuter.java:55)
+	at org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler$ConnectionWorker.handleCommand(DefaultIncomingConnectionHandler.java:163)
+	at org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler$ConnectionWorker.receiveAndHandleCommand(DefaultIncomingConnectionHandler.java:136)
+	at org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler$ConnectionWorker.run(DefaultIncomingConnectionHandler.java:124)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.ManagedExecutorImpl$1.run(ManagedExecutorImpl.java:48)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at org.gradle.internal.concurrent.ThreadFactoryImpl$ManagedThreadRunnable.run(ThreadFactoryImpl.java:56)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: java.io.IOException: Function not implemented
+	at java.io.UnixFileSystem.canonicalize0(Native Method)
+	at java.io.UnixFileSystem.canonicalize(UnixFileSystem.java:172)
+	at java.io.File.getCanonicalPath(File.java:618)
+	at java.io.File.getCanonicalFile(File.java:643)
+	at org.gradle.internal.FileUtils.canonicalize(FileUtils.java:202)
+	... 36 more
+2026-06-10T13:05:22.225+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Marking daemon stopped due to service stop. The daemon is running a build: false
+2026-06-10T13:05:22.243+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 14: dispatching Failure[value=org.gradle.api.UncheckedIOException: java.io.IOException: Function not implemented]
+2026-06-10T13:05:22.244+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Removing our presence to clients, eg. removing this address from the registry: [fb785ba4-632c-4050-893d-c92792bf5974 port:39215, addresses:[localhost/127.0.0.1]]
+2026-06-10T13:05:22.247+0000 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [fb785ba4-632c-4050-893d-c92792bf5974 port:39215, addresses:[localhost/127.0.0.1]]
+2026-06-10T13:05:22.269+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: Build{id=5d57f391-eb82-4885-a048-e4ece04808b8, currentDir=/storage/internal_new/project/SmartSwap}
+2026-06-10T13:05:22.491+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 15: received class org.gradle.launcher.daemon.protocol.CloseInput
+2026-06-10T13:05:22.492+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 15: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@446d0957
+2026-06-10T13:05:22.494+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 15: received class org.gradle.launcher.daemon.protocol.Finished
+2026-06-10T13:05:22.495+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 15: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@2328ab80
+2026-06-10T13:05:22.497+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@2328ab80
+2026-06-10T13:05:22.498+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 14: stopping connection
+2026-06-10T13:05:22.500+0000 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+2026-06-10T13:05:22.502+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 15: received null
+2026-06-10T13:05:22.507+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 15: Received end-of-input from client.
+2026-06-10T13:05:22.510+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 14: stopping connection
+2026-06-10T13:05:22.518+0000 [ERROR] [system.err] 
+2026-06-10T13:05:22.520+0000 [ERROR] [system.err] FAILURE: Build failed with an exception.
+2026-06-10T13:05:22.524+0000 [ERROR] [system.err] 
+2026-06-10T13:05:22.525+0000 [ERROR] [system.err] * What went wrong:
+2026-06-10T13:05:22.527+0000 [ERROR] [system.err] java.io.IOException: Function not implemented
+2026-06-10T13:05:22.529+0000 [ERROR] [system.err] 
+2026-06-10T13:05:22.530+0000 [ERROR] [system.err] * Try:
+2026-06-10T13:05:22.532+0000 [ERROR] [system.err] Run with --stacktrace option to get the stack trace. Run with --info or --debug option to get more log output. Run with --scan to get full insights.
+2026-06-10T13:05:22.539+0000 [ERROR] [system.err] 
+2026-06-10T13:05:22.541+0000 [ERROR] [system.err] * Get more help at https://help.gradle.org
