@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Two phones with a transfer arrow — simple SmartSwap logo -->
+    <!-- Left phone -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M22,30 Q22,26 26,26 L42,26 Q46,26 46,30 L46,78 Q46,82 42,82 L26,82 Q22,82 22,78 Z"/>
+    <path android:fillColor="#1E88E5"
+        android:pathData="M24,34 L44,34 L44,74 L24,74 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M31,77 Q31,75 34,75 Q37,75 37,77 Q37,79 34,79 Q31,79 31,77 Z"/>
+    <!-- Right phone -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M62,30 Q62,26 66,26 L82,26 Q86,26 86,30 L86,78 Q86,82 82,82 L66,82 Q62,82 62,78 Z"/>
+    <path android:fillColor="#1E88E5"
+        android:pathData="M64,34 L84,34 L84,74 L64,74 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M71,77 Q71,75 74,75 Q77,75 77,77 Q77,79 74,79 Q71,79 71,77 Z"/>
+    <!-- Transfer arrows -->
+    <path android:fillColor="#FF6F00"
+        android:pathData="M48,48 L60,48 L57,44 L60,48 L57,52 Z"/>
+    <path android:fillColor="#FF6F00"
+        android:pathData="M60,58 L48,58 L51,54 L48,58 L51,62 Z"/>
+</vector>

@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/layout_activity_main.xml.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/layout/activity_main.xml"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/xml_usb_device_filter.xml.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/xml/usb_device_filter.xml"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/layout_activity_transfer.xml.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/layout/activity_transfer.xml"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/drawable_ic_usb.xml.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/drawable/ic_usb.xml"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/drawable_ic_launcher_background.xml.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/res/merged/debug/drawable_ic_wifi.xml.flat",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/drawable/ic_wifi.xml"
+    }
+]

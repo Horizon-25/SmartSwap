@@ -1,0 +1,195 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.horizon.smartswap"
+4    android:versionCode="1"
+5    android:versionName="1.0" > <!-- Force Shizuku libraries to accept lower minSdk (we guard at runtime) -->
+6    <uses-sdk
+6-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:7:5-83
+7        android:minSdkVersion="23"
+7-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:7:5-83
+8        android:targetSdkVersion="30" />
+8-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:7:5-83
+9
+10    <uses-permission android:name="android.permission.INTERNET" />
+10-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:9:5-67
+10-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:9:22-64
+11    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+11-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:10:5-76
+11-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:10:22-73
+12    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+12-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:11:5-76
+12-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:11:22-73
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:12:5-79
+13-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:12:22-76
+14    <uses-permission
+14-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:13:5-14:38
+15        android:name="android.permission.ACCESS_FINE_LOCATION"
+15-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:13:22-76
+16        android:maxSdkVersion="32" />
+16-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:14:9-35
+17    <uses-permission
+17-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:15:5-16:38
+18        android:name="android.permission.ACCESS_COARSE_LOCATION"
+18-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:15:22-78
+19        android:maxSdkVersion="32" />
+19-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:16:9-35
+20    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+20-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:17:5-77
+20-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:17:22-74
+21    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+21-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:18:5-77
+21-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:18:22-74
+22    <uses-permission
+22-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:19:5-20:38
+23        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+23-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:19:22-78
+24        android:maxSdkVersion="28" />
+24-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:20:9-35
+25    <uses-permission
+25-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:21:5-22:38
+26        android:name="android.permission.READ_EXTERNAL_STORAGE"
+26-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:21:22-77
+27        android:maxSdkVersion="32" />
+27-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:22:9-35
+28    <uses-permission android:name="android.permission.CAMERA" />
+28-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:23:5-65
+28-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:23:22-62
+29    <uses-permission android:name="android.permission.READ_CONTACTS" />
+29-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:24:5-72
+29-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:24:22-69
+30    <uses-permission android:name="android.permission.WRITE_CONTACTS" />
+30-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:25:5-73
+30-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:25:22-70
+31    <uses-permission android:name="android.permission.READ_CALL_LOG" />
+31-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:26:5-72
+31-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:26:22-69
+32    <uses-permission android:name="android.permission.WRITE_CALL_LOG" />
+32-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:27:5-73
+32-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:27:22-70
+33    <uses-permission android:name="android.permission.READ_SMS" />
+33-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:28:5-67
+33-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:28:22-64
+34    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+34-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:29:5-30:40
+34-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:29:22-79
+35    <!-- Don't require camera, as this requires a rear camera. This allows it to work on the Nexus 7 -->
+36    <uses-feature
+36-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:25:5-27:36
+37        android:name="android.hardware.camera"
+37-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:26:9-47
+38        android:required="false" />
+38-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:27:9-33
+39    <uses-feature
+39-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:28:5-30:36
+40        android:name="android.hardware.camera.front"
+40-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:29:9-53
+41        android:required="false" /> <!-- TODO replace above two with next line after Android 4.2 -->
+41-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:30:9-33
+42    <!-- <uses-feature android:name="android.hardware.camera.any"/> -->
+43    <uses-feature
+43-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:33:5-35:36
+44        android:name="android.hardware.camera.autofocus"
+44-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:34:9-57
+45        android:required="false" />
+45-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:35:9-33
+46    <uses-feature
+46-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:36:5-38:36
+47        android:name="android.hardware.camera.flash"
+47-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:37:9-53
+48        android:required="false" />
+48-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:38:9-33
+49    <uses-feature
+49-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:39:5-41:36
+50        android:name="android.hardware.screen.landscape"
+50-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:40:9-57
+51        android:required="false" />
+51-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:41:9-33
+52    <uses-feature
+52-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:42:5-44:36
+53        android:name="android.hardware.wifi"
+53-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:43:9-45
+54        android:required="false" />
+54-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:44:9-33
+55
+56    <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
+56-->[dev.rikka.shizuku:provider:13.1.5] /home/test/.gradle/caches/transforms-2/files-2.1/e0eeb9f8eb9491bb6612d711901d73e4/provider-13.1.5/AndroidManifest.xml:8:5-78
+56-->[dev.rikka.shizuku:provider:13.1.5] /home/test/.gradle/caches/transforms-2/files-2.1/e0eeb9f8eb9491bb6612d711901d73e4/provider-13.1.5/AndroidManifest.xml:8:22-75
+57
+58    <application
+58-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:32:5-59:19
+59        android:allowBackup="true"
+59-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:33:9-35
+60        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+60-->[androidx.core:core:1.6.0] /home/test/.gradle/caches/transforms-2/files-2.1/5a92d8bb7f4fbe88262ae041c8afb039/core-1.6.0/AndroidManifest.xml:24:18-86
+61        android:debuggable="true"
+62        android:extractNativeLibs="false"
+63        android:icon="@mipmap/ic_launcher"
+63-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:34:9-43
+64        android:label="@string/app_name"
+64-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:35:9-41
+65        android:requestLegacyExternalStorage="true"
+65-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:39:9-52
+66        android:supportsRtl="true"
+66-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:36:9-35
+67        android:theme="@style/Theme.SmartSwap"
+67-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:37:9-47
+68        android:usesCleartextTraffic="true" >
+68-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:38:9-44
+69        <activity
+69-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:41:9-48:20
+70            android:name="com.horizon.smartswap.MainActivity"
+70-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:42:13-41
+71            android:exported="true" >
+71-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:43:13-36
+72            <intent-filter>
+72-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:44:13-47:29
+73                <action android:name="android.intent.action.MAIN" />
+73-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:45:17-69
+73-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:45:25-66
+74
+75                <category android:name="android.intent.category.LAUNCHER" />
+75-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:46:17-77
+75-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:46:27-74
+76            </intent-filter>
+77        </activity>
+78        <activity
+78-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:50:9-52:40
+79            android:name="com.horizon.smartswap.TransferActivity"
+79-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:51:13-45
+80            android:exported="false" />
+80-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:52:13-37
+81
+82        <service
+82-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:54:9-57:40
+83            android:name="com.horizon.smartswap.engine.WirelessEngine$TransferService"
+83-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:55:13-66
+84            android:exported="false"
+84-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:57:13-37
+85            android:foregroundServiceType="dataSync" />
+85-->/storage/internal_new/project/SmartSwap/app/src/main/AndroidManifest.xml:56:13-53
+86
+87        <activity
+87-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:47:9-53:63
+88            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+88-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:48:13-74
+89            android:clearTaskOnLaunch="true"
+89-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:49:13-45
+90            android:screenOrientation="sensorLandscape"
+90-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:50:13-56
+91            android:stateNotNeeded="true"
+91-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:51:13-42
+92            android:theme="@style/zxing_CaptureTheme"
+92-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:52:13-54
+93            android:windowSoftInputMode="stateAlwaysHidden" />
+93-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/test/.gradle/caches/transforms-2/files-2.1/689651d67e83452f9fda78b3fa83fa3e/zxing-android-embedded-4.3.0/AndroidManifest.xml:53:13-60
+94
+95        <meta-data
+95-->[dev.rikka.shizuku:provider:13.1.5] /home/test/.gradle/caches/transforms-2/files-2.1/e0eeb9f8eb9491bb6612d711901d73e4/provider-13.1.5/AndroidManifest.xml:11:9-13:36
+96            android:name="moe.shizuku.client.V3_SUPPORT"
+96-->[dev.rikka.shizuku:provider:13.1.5] /home/test/.gradle/caches/transforms-2/files-2.1/e0eeb9f8eb9491bb6612d711901d73e4/provider-13.1.5/AndroidManifest.xml:12:13-57
+97            android:value="true" />
+97-->[dev.rikka.shizuku:provider:13.1.5] /home/test/.gradle/caches/transforms-2/files-2.1/e0eeb9f8eb9491bb6612d711901d73e4/provider-13.1.5/AndroidManifest.xml:13:13-33
+98    </application>
+99
+100</manifest>

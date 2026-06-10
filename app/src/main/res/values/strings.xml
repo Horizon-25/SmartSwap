@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">SmartSwap</string>
+    <string name="send_files">Send Files</string>
+    <string name="receive_files">Receive Files</string>
+    <string name="send_full_backup">Send Full Backup</string>
+    <string name="receive_full_backup">Receive Full Backup</string>
+    <string name="transfer_complete">Transfer complete!</string>
+    <string name="transfer_failed">Transfer failed. Check connection and try again.</string>
+    <string name="include_apks_title">Include installed apps?</string>
+    <string name="include_apks_msg">Also backup installed APK files from the source device?</string>
+    <string name="shizuku_unavailable_title">Shizuku not available</string>
+    <string name="shizuku_unavailable_msg">App data backup (game saves, settings) requires Shizuku running on the source device. It is not detected.\n\nContinue without app data?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="skip_continue">Skip &amp; Continue</string>
+    <string name="cancel">Cancel</string>
+    <string name="start_receiving">Start Receiving</string>
+    <string name="waiting_for_sender">Waiting for sender to scan QR\u2026</string>
+    <string name="no_wifi">No Wi-Fi connection. Connect to a network first.</string>
+</resources> 

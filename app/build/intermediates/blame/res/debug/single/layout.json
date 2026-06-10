@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/incremental/mergeDebugResources/stripped.dir/layout/activity_main.xml",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/layout/activity_main.xml"
+    },
+    {
+        "merged": "/storage/internal_new/project/SmartSwap/app/build/intermediates/incremental/mergeDebugResources/stripped.dir/layout/activity_transfer.xml",
+        "source": "/storage/internal_new/project/SmartSwap/app/src/main/res/layout/activity_transfer.xml"
+    }
+]
